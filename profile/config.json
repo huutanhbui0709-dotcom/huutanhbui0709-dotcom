@@ -1,0 +1,122 @@
+{
+  "username": "huutanhbui0709-dotcom",
+  "header": {
+    "pixelName": "TANH BH (RYAN)",
+    "fullName": "Bui Huu Tanh (Ryan)",
+    "role": "IT Helpdesk & Application Support • Automation & Web Builder",
+    "highlights": "DMS / WMS / TMS • SAP Ops • >95% SLA • 90% Automation Effort Saved",
+    "location": "Can Tho, Viet Nam",
+    "photo": "profile/avatar.jpg"
+  },
+  "theme": "amber",
+  "about": [
+    {
+      "tag": "HEAD -> main",
+      "message": "feat: building AI dubbing studio, DMS tools & workflow automation",
+      "date": "today",
+      "tone": "head"
+    },
+    {
+      "tag": "ops:",
+      "message": "support: DMS/WMS/TMS & SAP ops at 5S (10k+ users, >95% SLA)",
+      "date": "03/2025 - now",
+      "tone": "mid"
+    },
+    {
+      "tag": "ship:",
+      "message": "deploy: e-commerce & web apps on Vercel, Netlify & MySQL",
+      "date": "2024 - now",
+      "tone": "warm"
+    },
+    {
+      "tag": "cert:",
+      "message": "earn: Back-End (CUSC), Cisco Cybersecurity & English B1",
+      "date": "2023 - 2024",
+      "tone": "warm"
+    },
+    {
+      "tag": "init:",
+      "message": "grad: B.E. Computer Networks & Data Comms @ Can Tho Univ.",
+      "date": "2020 - 2024",
+      "tone": "base"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css3" },
+    { "name": "Bootstrap", "icon": "bootstrap" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Netlify", "icon": "netlify" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "SAP", "icon": "sap" },
+    { "name": "Windows", "icon": "windows" }
+  ],
+  "projects": [
+    {
+      "repo": "vietvoice-ai-dubbing-",
+      "name": "vietvoice-ai-dubbing-",
+      "url": "https://github.com/huutanhbui0709-dotcom/vietvoice-ai-dubbing-",
+      "description": "Vietnamese AI Text-to-Speech & Video Dubbing Studio with multi-model fallback and timeline editor.",
+      "language": "JavaScript",
+      "tags": ["AI TTS", "Dubbing", "Python"]
+    },
+    {
+      "repo": "cuahanghuutanh",
+      "name": "cuahanghuutanh",
+      "url": "https://cuahanghuutanh.vercel.app",
+      "description": "Production e-commerce website deployed on Vercel with catalog management and responsive UI.",
+      "language": "JavaScript",
+      "tags": ["E-Commerce", "Vercel", "Web App"]
+    },
+    {
+      "repo": "dms_tool_nvn",
+      "name": "dms_tool_nvn",
+      "url": "https://github.com/huutanhbui0709-dotcom/dms_tool_nvn",
+      "description": "Fast DMS search & lookup utility built to streamline enterprise application support workflows.",
+      "language": "HTML",
+      "tags": ["DMS Tool", "Support", "Automation"]
+    },
+    {
+      "repo": "AI_CreatePPT",
+      "name": "AI_CreatePPT",
+      "url": "https://github.com/huutanhbui0709-dotcom/AI_CreatePPT",
+      "description": "Automated PowerPoint presentation generator driven by structured AI workflow pipelines.",
+      "language": "Python",
+      "tags": ["AI Workflow", "Automation", "PPTX"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sub": "@huutanhbui0709",
+      "url": "https://github.com/huutanhbui0709-dotcom",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "sub": "tanh-b",
+      "url": "https://www.linkedin.com/in/tanh-b-b76823435",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sub": "huutanhbui0709",
+      "url": "mailto:huutanhbui0709@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "Live Demo",
+      "sub": "cuahanghuutanh",
+      "url": "https://cuahanghuutanh.vercel.app",
+      "icon": "globe"
+    }
+  ]
+}
