@@ -1028,10 +1028,11 @@ function pictureTag(name, alt, widthAttr) {
 }
 
 function buildReadme(config) {
-  const projPairs = [
-    [0, 1],
-    [2, 3],
-  ];
+  const shown = config.projects.slice(0, 6);
+  const projPairs = [];
+  for (let i = 0; i < shown.length; i += 2) {
+    projPairs.push([i, i + 1]);
+  }
 
   const lines = [
     `<p align="center">${pictureTag('header', `${config.header.fullName} — GitHub Profile Banner`, '100%')}</p>`,
@@ -1043,11 +1044,15 @@ function buildReadme(config) {
   ];
 
   for (const [a, b] of projPairs) {
-    const pA = config.projects[a];
-    const pB = config.projects[b];
+    const pA = shown[a];
+    const pB = shown[b];
     if (pA && pB) {
       lines.push(
         `<p align="center"><a href="${esc(pA.url)}">${pictureTag(`project-${a}`, `${pA.name} — ${pA.description}`, '49%')}</a> <a href="${esc(pB.url)}">${pictureTag(`project-${b}`, `${pB.name} — ${pB.description}`, '49%')}</a></p>`,
+      );
+    } else if (pA) {
+      lines.push(
+        `<p align="center"><a href="${esc(pA.url)}">${pictureTag(`project-${a}`, `${pA.name} — ${pA.description}`, '49%')}</a></p>`,
       );
     }
   }
@@ -1081,7 +1086,7 @@ async function main() {
       ['languages', renderLanguagesCard(config, data, mode)],
       ['streak', renderStreakCard(config, data, mode)],
       ['projects-header', renderProjectsHeaderCard(config, mode)],
-      ...config.projects.slice(0, 4).map((proj, i) => [`project-${i}`, renderProjectCard(config, proj, data, i, mode)]),
+      ...config.projects.slice(0, 6).map((proj, i) => [`project-${i}`, renderProjectCard(config, proj, data, i, mode)]),
       ...config.links.slice(0, 4).map((link, i) => [`link-${i}`, renderLinkCard(config, link, i, mode)]),
       ['footer', renderFooterCard(config, data, mode)],
     ];

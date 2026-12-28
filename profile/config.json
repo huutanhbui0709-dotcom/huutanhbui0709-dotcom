@@ -61,6 +61,14 @@
   ],
   "projects": [
     {
+      "repo": "RTEditV",
+      "name": "RTEditV",
+      "url": "https://github.com/huutanhbui0709-dotcom/RTEditV",
+      "description": "Client-first video editor & Vietnamese 3-AI speaker diarization studio on WebCodecs and Cloudflare.",
+      "language": "TypeScript",
+      "tags": ["Video Editor", "3-AI Audio", "WebCodecs"]
+    },
+    {
       "repo": "vietvoice-ai-dubbing-",
       "name": "vietvoice-ai-dubbing-",
       "url": "https://github.com/huutanhbui0709-dotcom/vietvoice-ai-dubbing-",
@@ -91,6 +99,14 @@
       "description": "Automated PowerPoint presentation generator driven by structured AI workflow pipelines.",
       "language": "Python",
       "tags": ["AI Workflow", "Automation", "PPTX"]
+    },
+    {
+      "repo": "hamy_calendar",
+      "name": "hamy_calendar",
+      "url": "https://github.com/huutanhbui0709-dotcom/hamy_calendar",
+      "description": "Staff shift scheduling web app built for CF Ha My coffee shop.",
+      "language": "JavaScript",
+      "tags": ["Scheduling", "Web App", "Operations"]
     }
   ],
   "links": [
