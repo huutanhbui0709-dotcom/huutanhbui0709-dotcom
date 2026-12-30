@@ -145,6 +145,7 @@ export function getPalette(themeName = 'amber', mode = 'dark') {
 export const LANGUAGE_COLORS = {
   JavaScript: '#F59E0B',
   TypeScript: '#3178C6',
+  'C#': '#178600',
   HTML: '#E34C26',
   CSS: '#563D7C',
   Python: '#3572A5',

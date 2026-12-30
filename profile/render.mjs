@@ -1028,7 +1028,7 @@ function pictureTag(name, alt, widthAttr) {
 }
 
 function buildReadme(config) {
-  const shown = config.projects.slice(0, 6);
+  const shown = config.projects.slice(0, 8);
   const projPairs = [];
   for (let i = 0; i < shown.length; i += 2) {
     projPairs.push([i, i + 1]);
@@ -1086,7 +1086,7 @@ async function main() {
       ['languages', renderLanguagesCard(config, data, mode)],
       ['streak', renderStreakCard(config, data, mode)],
       ['projects-header', renderProjectsHeaderCard(config, mode)],
-      ...config.projects.slice(0, 6).map((proj, i) => [`project-${i}`, renderProjectCard(config, proj, data, i, mode)]),
+      ...config.projects.slice(0, 8).map((proj, i) => [`project-${i}`, renderProjectCard(config, proj, data, i, mode)]),
       ...config.links.slice(0, 4).map((link, i) => [`link-${i}`, renderLinkCard(config, link, i, mode)]),
       ['footer', renderFooterCard(config, data, mode)],
     ];

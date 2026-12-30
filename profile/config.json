@@ -61,6 +61,14 @@
   ],
   "projects": [
     {
+      "repo": "RTMeeting",
+      "name": "RTMeeting",
+      "url": "https://github.com/huutanhbui0709-dotcom/RTMeeting",
+      "description": "Windows tray meeting recorder with Vietnamese-English AI transcription & meeting analysis on Cloudflare.",
+      "language": "C#",
+      "tags": ["Meeting AI", "Speech-to-Text", "Cloudflare"]
+    },
+    {
       "repo": "RTEditV",
       "name": "RTEditV",
       "url": "https://github.com/huutanhbui0709-dotcom/RTEditV",
